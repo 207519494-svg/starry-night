@@ -12,7 +12,7 @@ body{display:grid;place-items:center}b{font:36px Georgia;color:#ffe1a3;text-shad
  if(!window.crypto||!crypto.subtle){note.textContent='请用手机自带浏览器打开完整链接';return}
  let packet;
  try{
-  const resp=await fetch('sky.bin',{credentials:'omit',referrerPolicy:'no-referrer'});
+  const resp=await fetch('sky.bin?v=3',{cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer'});
   if(!resp.ok)throw Error();
   packet=new Uint8Array(await resp.arrayBuffer());
  }catch{
